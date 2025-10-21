@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-purple-50 font-dmsans">
+<nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+  <div class=" mx-auto px-6 py-4 flex items-center justify-between">
+    <h1 class="text-2xl font-redhat font-bold text-[#7E22CE]">Samaa.</h1>
+    <ul class="hidden md:flex space-x-8 font-dmsans text-gray-700">
+      <li><a href="#about" class="hover:text-[#C084FC] transition">About</a></li>
+      <li><a href="#projects" class="hover:text-[#C084FC] transition">Projects</a></li>
+      <li><a href="#services" class="hover:text-[#C084FC] transition">Services</a></li>
+      <li><a href="#contact" class="hover:text-[#C084FC] transition">Contact</a></li>
+    </ul>
+    <button id="menu-btn" class="md:hidden text-3xl text-[#C084FC] focus:outline-none">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div id="menu" class="hidden md:hidden bg-purple-50">
+    <ul class="flex flex-col items-center space-y-4 py-6 font-dmsans text-gray-700">
+      <li><a href="#about" class="hover:text-[#C084FC] transition">About</a></li>
+      <li><a href="#projects" class="hover:text-[#C084FC] transition">Projects</a></li>
+      <li><a href="#services" class="hover:text-[#C084FC] transition">Services</a></li>
+      <li><a href="#contact" class="hover:text-[#C084FC] transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<section class="relative h-screen w-full flex items-center justify-center text-white">
+  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover">
+    <source src="./portfolioSamaa/Untitled design (5).mp4" type="video/mp4">
+  </video>
+  <div class="absolute top-0 left-0 w-full h-full bg-black bg-opacity-40"></div>
+  <div class="relative text-center px-6">
+    <h1 class="text-5xl md:text-6xl font-redhat font-bold mb-4">Hi-I'm Samaa</h1>
+    <p class="text-xl md:text-2xl mb-8">A passionate mobile app developer creating modern and high-performance apps</p>
+    <a href="#projects" class="bg-[#C084FC] text-white px-6 py-3 rounded-full hover:bg-[#A855F7] transition">See My Work</a>
+     <a href="#contact" class="inline-block bg-white/10 text-white px-5 py-3 rounded-full border border-white/20 hover:bg-white/20 transition">
+            Let’s talk
+          </a>
+  </div>
+</section>
+
+
+<section id="about" class="py-24 px-6 mx-auto fade-in">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">About Me</h2>
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-8 text-gray-700 text-xl">
+    <p class="flex-1 text-center md:text-left">
+     Hello! I'm Samaa, a mobile app developer with a passion for crafting intuitive, fast, and visually appealing mobile applications. I specialize in building cross-platform apps with clean UI and smooth user experiences. My goal is to turn ideas into apps that people love to use.</p>
+    <img src="./portfolioSamaa/ChatGPT_Image_Oct_20__2025__11_49_04_PM-removebg-preview.png" 
+         alt="Picture" 
+         class="w-48 h-48">
+  </div>
+</section>
+
+
+<section id="projects" class="py-24 px-6 mx-auto fade-in bg-purple-50">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Projects</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioSamaa/photo_2025-09-06_21-22-23.jpg" alt="Project 1" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">ChatMate</h3>
+        <p class="text-gray-600">Built a real-time chat application similar to WhatsApp with Firebase backend integration.</p>
+      </div>
+    </div>
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioSamaa/Screenshot 2025-10-20 221552.png" alt="Project 2" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Vital Touch</h3>
+        <p class="text-gray-600">Developed the mobile interface for a smart wearable health-monitoring system using Flutter.</p>
+      </div>
+    </div>
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioSamaa/WhatsApp Image 2025-10-20 at 22.18.59_072b976b.jpg" alt="Project 3" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">To-Do List</h3>
+        <p class="text-gray-600">Flutter Developer — designed the UI, implemented task and category logic, and added animations for better user experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="experience" class="py-24 px-6 mx-auto fade-in">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Experience</h2>
+  <ul class="space-y-6 max-w-3xl mx-auto text-gray-700 text-lg">
+    <li><strong>Mobile App Developer</strong> - NTI Mobile app Developer (2025)</li>
+    <li><strong>Freelance Developer</strong> - Freelance (2025-Present)</li>
+  </ul>
+</section>
+
+
+<section id="services" class="py-24 px-6 mx-auto fade-in bg-purple-50">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Services</h2>
+  <div class="grid md:grid-cols-3 gap-8 text-center text-gray-700">
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+      <div class="text-[#C084FC] text-5xl mb-4 flex justify-center transition duration-300 hover:drop-shadow-[0_0_12px_#C084FC]">
+        <i class="fa-solid fa-paintbrush"></i>
+      </div>
+      <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Mobile App Design</h3>
+      <p>Designing modern, user-focused app interfaces.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+      <div class="text-[#C084FC] text-5xl mb-4 flex justify-center transition duration-300 hover:drop-shadow-[0_0_12px_#C084FC]">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">App Development</h3>
+      <p>Building fast, reliable Android applications.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+      <div class="text-[#C084FC] text-5xl mb-4 flex justify-center transition duration-300 hover:drop-shadow-[0_0_12px_#C084FC]">
+        <i class="fa-solid fa-lightbulb"></i>
+      </div>
+      <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">UI/UX Consulting</h3>
+      <p>Improving mobile app usability and design flow.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="py-24 bg-[#E9D5FF] text-center">
+  <h2 class="text-4xl font-redhat font-bold mb-12 text-[#7E22CE]">Contact Me</h2>
+  <p class="text-gray-700 text-lg mb-8 font-dmsans">
+    Let’s collaborate! Whether you need a brand-new app or want to improve your existing one, I’d love to help bring your vision to life.
+  </p>
+  <div class="flex justify-center gap-6">
+    <a href="mailto:semaaali76@gmail.com" 
+       class="flex items-center gap-3 bg-[#C084FC] hover:bg-[#A855F7] text-white px-6 py-3 rounded-full shadow-md transition font-dmsans">
+      <i class="fa-solid fa-envelope text-xl"></i>
+      <span>Email Me</span>
+    </a>
+    <a href="https://www.linkedin.com/in/samaa-ali-608904330/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+       class="flex items-center gap-3 bg-[#7E22CE] hover:bg-[#6B21A8] text-white px-6 py-3 rounded-full shadow-md transition font-dmsans">
+      <i class="fa-brands fa-linkedin text-xl"></i>
+      <span>LinkedIn</span>
+    </a>
+  </div>
+</section>
+<footer class="py-6 text-center text-gray-600 bg-white bg-opacity-80 backdrop-blur-md">
+  2025 Samaa. 
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
